@@ -1,0 +1,40 @@
+:root {
+  --bg-color: #f4f6f9;
+  --bg-gradient: linear-gradient(135deg, #01253d, rgb(17, 224, 200));
+  --text-color: #334155;
+  --surface-color: #ffffff;
+  --border-color: #e2e8f0;
+  --btn-bg: #334155;
+  --btn-text: #ffffff;
+  --exclusif: #ffd500;
+}
+
+:root[data-theme="dark"] {
+  --bg-color: #0a090b;
+  --text-color: #fafafa;
+  --surface-color: #18181b;
+  --border-color: #27272a;
+  --btn-bg: #fafafa;
+  --btn-text: #09090b;
+}
+/* Style propre pour le bouton thème */
+.theme-toggle {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.theme-toggle:hover {
+  background-color: var(--bg-color);
+}
+
+.theme-toggle img {
+  width: 22px;
+  height: 22px;
+  display: block;
+}

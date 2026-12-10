@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/body.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/search.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/hero-section.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="icon" type="image/jpeg" href="img/showmovies.jpeg">
+    <title>app.Showmoviess.cd</title>
+</head>
+
+<body>
+    <nav class="navbar">
+        <!-- Logo à gauche -->
+        <div class="nav-logos">
+            <a href="#accueil">
+                <img src="img/showmovies.jpeg" alt="Logo ShowMoviess">
+            </a>
+        </div>
+
+        <!-- Barre de recherche au centre -->
+        <form class="search-bar" action="search.html" method="get" role="search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8a94a6" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="searchInput" name="q" placeholder="Recherche..." aria-label="Rechercher un film">
+        </form>
+
+        <!-- Menu, thème et icône profil à droite -->
+        <div class="nav-right">
+            <ul id="menu">
+                <li><a href="#accueil" class="active">Accueil</a></li>
+                <li><a href="#Movies">Films</a></li>
+            </ul>
+
+            <!-- Bouton mode sombre -->
+            <button type="button" class="theme-toggle" id="themeToggleBtn" aria-label="Changer le thème">
+                <span class="sun-icon" id="sunIcon"><img src="img/Sun.png" alt="Mode clair"></span>
+                <span class="moon-icon" id="moonIcon"><img src="img/Moon.png" alt="Mode sombre"></span>
+            </button>
+
+            <a href="#profil" class="profile-btn" aria-label="Profil">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </a>
+        </div>
+    </nav>
+
+
+    <main id="accueil" class="hero-section">
+        <!-- Mosaïque d'affiches à gauche -->
+        <div class="hero-posters">
+            <!-- Colonne 1 -->
+            <div class="poster-col col-loop-1">
+                <div class="poster-track">
+                    <div class="poster-card card-landscape">
+                        <img src="img/spiderman.jpeg" alt="Affiche film 1">
+                    </div>
+                    <div class="poster-card card-tall">
+                        <img src="img/zootopia2.jpg" alt="Affiche film 2">
+                    </div>
+
+                    <div class="poster-card card-landscape" aria-hidden="true">
+                        <img src="img/spiderman.jpeg" alt="">
+                    </div>
+                    <div class="poster-card card-tall" aria-hidden="true">
+                        <img src="img/zootopia2.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colonne 2 -->
+            <div class="poster-col col-loop-2">
+                <div class="poster-track">
+                    <div class="poster-card card-landscape">
+                        <img src="img/Godwithus.jpg" alt="Affiche film 3">
+                    </div>
+                    <div class="poster-card card-landscape">
+                        <img src="img/asterix.jpg" alt="Affiche film 4">
+                    </div>
+                    <div class="poster-card card-landscape">
+                        <img src="img/the flash.jpg" alt="Affiche film 5">
+                    </div>
+
+                    <div class="poster-card card-landscape" aria-hidden="true">
+                        <img src="img/Godwithus.jpg" alt="">
+                    </div>
+                    <div class="poster-card card-landscape" aria-hidden="true">
+                        <img src="img/asterix.jpg" alt="">
+                    </div>
+                    <div class="poster-card card-landscape" aria-hidden="true">
+                        <img src="img/the flash.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colonne 3 (partiellement fondue dans le décor) -->
+            <div class="poster-col col-loop-3">
+                <div class="poster-track">
+                    <div class="poster-card card-tall">
+                        <img src="img/black_panther.jpg" alt="Affiche film 7">
+                    </div>
+                    <div class="poster-card card-landscape">
+                        <img src="img/panther2.jpg" alt="Affiche film 8">
+                    </div>
+
+                    <div class="poster-card card-tall" aria-hidden="true">
+                        <img src="img/black_panther.jpg" alt="">
+                    </div>
+                    <div class="poster-card card-landscape" aria-hidden="true">
+                        <img src="img/panther2.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dégradé de transition vers le contenu -->
+            <div class="posters-fade"></div>
+        </div>
+
+
+        <!-- Contenu texte et boutons à droite -->
+        <div class="hero-content">
+            <h1>Regardez des films, des séries et bien plus encore sur ShowMoviess</h1>
+            <p>
+                Productions exclusives, films à succès, séries cultes et nouveautés :
+                tout est là. Créez votre compte et profitez de tout le catalogue en illimité.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#login" class="btn-hero">Déjà membre ? Connectez-vous</a>
+
+                <div class="hero-divider">
+                    <span>ou</span>
+                </div>
+
+                <a href="#register" class="btn-hero">Commencer l'inscription</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Section Films Tendances (chargée dynamiquement depuis OMDb via js/home.js) -->
+    <section id="Movies" class="trending-section">
+        <div class="trending-header">
+            <div class="trending-title">
+                <h2>Films tendances</h2>
+                <span class="badge-live">Top 10</span>
+            </div>
+
+            <!-- Boutons de navigation du carrousel -->
+            <div class="slider-controls">
+                <button type="button" class="slider-btn" id="prevBtn" aria-label="Précédent">&#10094;</button>
+                <button type="button" class="slider-btn" id="nextBtn" aria-label="Suivant">&#10095;</button>
+            </div>
+        </div>
+
+        <!-- Rangée défilante des cartes -->
+        <div class="movies-row" id="trendingRow">
+            <p class="loading-msg">Chargement des films tendances...</p>
+        </div>
+    </section>
+
+    <section id="action-movies" class="trending-section">
+        <div class="trending-header">
+            <div class="trending-title">
+                <h2>Action &amp; Blockbusters</h2>
+                <span class="badge-live">Sélection</span>
+            </div>
+            <div class="slider-controls">
+                <button type="button" class="slider-btn" data-prev="actionRow" aria-label="Précédent">&#10094;</button>
+                <button type="button" class="slider-btn" data-next="actionRow" aria-label="Suivant">&#10095;</button>
+            </div>
+        </div>
+        <div class="movies-row" id="actionRow">
+            <p class="loading-msg">Chargement des films en cours...</p>
+        </div>
+    </section>
+
+    <!-- Section 3 : Sci-Fi & Aventure -->
+    <section id="scifi-movies" class="trending-section">
+        <div class="trending-header">
+            <div class="trending-title">
+                <h2>Sci-Fi &amp; Aventure</h2>
+                <span class="badge-live">Populaire</span>
+            </div>
+            <div class="slider-controls">
+                <button type="button" class="slider-btn" data-prev="scifiRow" aria-label="Précédent">&#10094;</button>
+                <button type="button" class="slider-btn" data-next="scifiRow" aria-label="Suivant">&#10095;</button>
+            </div>
+        </div>
+        <div class="movies-row" id="scifiRow">
+            <p class="loading-msg">Chargement des films en cours...</p>
+        </div>
+    </section>
+
+    <section id="movies-2024" class="trending-section">
+        <div class="trending-header">
+            <div class="trending-title">
+                <h2>Sorties 2024</h2>
+                <span class="badge-live">2024</span>
+            </div>
+            <div class="slider-controls">
+                <button type="button" class="slider-btn" data-prev="row2024" aria-label="Précédent">&#10094;</button>
+                <button type="button" class="slider-btn" data-next="row2024" aria-label="Suivant">&#10095;</button>
+            </div>
+        </div>
+
+        <div class="movies-row" id="row2024">
+            <p class="loading-msg">Chargement des films de 2024...</p>
+        </div>
+
+        <div class="load-more-2024-wrap">
+            <button type="button" class="btn-plus-secondary" id="loadMore2024Btn">
+                Charger plus
+            </button>
+        </div>
+    </section>
+
+    <section id="showmovies-plus" class="plus-section">
+        <div class="plus-banner">
+            <div class="plus-content">
+                <span class="plus-tag">SHOWMOVIESS+</span>
+                <h2>L'expérience cinéma sans limite, où que tu sois</h2>
+                <p>
+                    Retrouve les sorties exclusives, les sagas complètes et tes séries préférées en haute définition,
+                    avec une reprise de lecture instantanée et une liste personnelle sur tous tes écrans.
+                </p>
+
+                <ul class="plus-features">
+                    <li><span>&#10003;</span> Catalogue exclusif &amp; nouveautés régulières</li>
+                    <li><span>&#10003;</span> Lecture fluide en Full HD et 4K</li>
+                    <li><span>&#10003;</span> Accès rapide depuis ordinateur, tablette et mobile</li>
+                </ul>
+
+                <div class="plus-cta-group">
+                    <a href="#showmovies-plus" class="btn-plus-primary">Découvrir ShowMoviess+</a>
+                    <a href="#Movies" class="btn-plus-secondary">Explorer le catalogue</a>
+                </div>
+            </div>
+
+            <div class="plus-showcase">
+                <div class="plus-card-main">
+                    <img src="img/Batman.avif" alt="À la une sur ShowMoviess+">
+                    <div class="plus-card-caption">
+                        <span class="plus-pill">Exclusivité +</span>
+                        <h3>À l'affiche cette semaine</h3>
+                        <p>Découvre les titres les plus regardés de la plateforme</p>
+                    </div>
+                </div>
+
+                <div class="plus-card-side">
+                    <img src="img/serpent.webp" alt="Film vedette 1">
+                    <img src="img/the flash.jpg" alt="Film vedette 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <!-- Colonne marque -->
+            <div class="footer-brand">
+                <a href="#accueil" class="footer-logo">
+                    <img src="img/showmovies.jpeg" alt="Logo ShowMoviess">
+                </a>
+                <p>
+                    Ta plateforme de streaming pour découvrir les meilleurs films, séries et exclusivités ShowMoviess+
+                    en haute définition.
+                </p>
+            </div>
+
+            <!-- Colonne Navigation -->
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#Movies">Films tendances</a></li>
+                    <li><a href="#showmovies-plus">ShowMoviess+</a></li>
+                    <li><a href="#profil">Mon compte</a></li>
+                </ul>
+            </div>
+
+            <!-- Colonne Catégories -->
+            <div class="footer-col">
+                <h4>Catégories</h4>
+                <ul>
+                    <li><a href="#Movies">Action &amp; Aventure</a></li>
+                    <li><a href="#Movies">Animation</a></li>
+                    <li><a href="#Movies">Drame</a></li>
+                    <li><a href="#Movies">Science-Fiction</a></li>
+                </ul>
+            </div>
+
+            <!-- Colonne Aide & Légal -->
+            <div class="footer-col">
+                <h4>Aide &amp; Infos</h4>
+                <ul>
+                    <li><a href="#faq">Centre d'aide</a></li>
+                    <li><a href="#cgu">Conditions d'utilisation</a></li>
+                    <li><a href="#confidentialite">Confidentialité</a></li>
+                    <li><a href="#contact">Nous contacter</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 ShowMoviess (app.Showmoviess.cd). Tous droits réservés.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="X / Twitter">X</a>
+                <a href="#" aria-label="YouTube">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script type="module" src="js/api.js"></script>
+    <script type="module" src="js/slider.js"></script>
+    <script type="module" src="js/home.js"></script>
+    <script type="module" src="js/search.js"></script>
+</body>
+
+</html>
